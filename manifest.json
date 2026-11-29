@@ -1,49 +1,49 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "ed437dcf1dc80c9f7dac65e2d2f698f9ffa36b9682ffaaa5476417ae50e1f5ba",
+  "snapshotId": "36b88947967cde2c5d709304829d414352fbaabc7d97f23e9b9abba185d4a1b4",
   "publicDataPolicy": "daily-aggregates-only-v1",
-  "generatedAt": "2026-11-28T07:34:13.069Z",
+  "generatedAt": "2026-11-29T03:13:42.703Z",
   "source": "github",
   "username": "G-shiy",
   "sourceCommit": "e98c996e8973cb4e5cec3907493029e7dd5d7e0a",
-  "workflowRun": "46121802075",
+  "workflowRun": "46219381348",
   "calendarDays": 365,
-  "rangeStart": "2025-11-29",
-  "rangeEnd": "2026-11-28",
+  "rangeStart": "2025-11-30",
+  "rangeEnd": "2026-11-29",
   "currentDayPartial": true,
   "ranges": {
     "30": {
-      "total": 21,
-      "startDate": "2026-10-30",
-      "endDate": "2026-11-28"
+      "total": 24,
+      "startDate": "2026-10-31",
+      "endDate": "2026-11-29"
     },
     "90": {
-      "total": 156,
-      "startDate": "2026-08-31",
-      "endDate": "2026-11-28"
+      "total": 157,
+      "startDate": "2026-09-01",
+      "endDate": "2026-11-29"
     },
     "365": {
-      "total": 1852,
-      "startDate": "2025-11-29",
-      "endDate": "2026-11-28"
+      "total": 1857,
+      "startDate": "2025-11-30",
+      "endDate": "2026-11-29"
     }
   },
   "assets": {
     "index.html": {
-      "bytes": 42957,
-      "sha256": "aa384de3aba8426968610fe443355317c23c2e2809cddbb7f4b8d7e22f4ad7f8"
+      "bytes": 42961,
+      "sha256": "484220f6c46cdb552aff98e10729dbed627c77b2f169084b390c9596d0a3309f"
     },
     "activity-30d.svg": {
-      "bytes": 5368,
-      "sha256": "7b9133c8ea2c658f34dd594c18c63eaef29da95b731b62ee44e86553c595d34e"
+      "bytes": 5362,
+      "sha256": "cd18e701be46979e47e17e6bd8f3846f9ef60873197fd42ef3cd6ff2cce7a9c9"
     },
     "activity-90d.svg": {
-      "bytes": 13530,
-      "sha256": "beb0dcde5fb2956cdbf964ab8611218e75ccff9b021dafbc27d66c2d1c0432ad"
+      "bytes": 13480,
+      "sha256": "f6f3e04a3dfee361e39069021ca875501ba42c0e86bdcc756a80ca140229fd5c"
     },
     "activity-365d.svg": {
-      "bytes": 54651,
-      "sha256": "de9bd7ebd3a93033d86997cd947a62b2adfaffebc4fd908fb088e191b5024389"
+      "bytes": 54770,
+      "sha256": "21c13030c5a8bc8eed8fd9a03c8dced2061b9cc204bfc2d6142badbc1bd1f830"
     }
   }
 }
