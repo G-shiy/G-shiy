@@ -1,49 +1,49 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "0bf5238e3a6677fd2f472387ca320f2f551c08351da2954b72322ad6b04ac194",
+  "snapshotId": "a837692f1f60ec0883988d132d4d7f91cb20f175c58ab7c22d4790a3dd63d708",
   "publicDataPolicy": "daily-aggregates-only-v1",
-  "generatedAt": "2026-12-05T02:01:43.154Z",
+  "generatedAt": "2026-12-06T00:54:08.148Z",
   "source": "github",
   "username": "G-shiy",
   "sourceCommit": "e98c996e8973cb4e5cec3907493029e7dd5d7e0a",
-  "workflowRun": "47465006001",
+  "workflowRun": "47590227585",
   "calendarDays": 365,
-  "rangeStart": "2025-12-06",
-  "rangeEnd": "2026-12-05",
+  "rangeStart": "2025-12-07",
+  "rangeEnd": "2026-12-06",
   "currentDayPartial": true,
   "ranges": {
     "30": {
-      "total": 13,
-      "startDate": "2026-11-06",
-      "endDate": "2026-12-05"
+      "total": 9,
+      "startDate": "2026-11-07",
+      "endDate": "2026-12-06"
     },
     "90": {
-      "total": 142,
-      "startDate": "2026-09-07",
-      "endDate": "2026-12-05"
+      "total": 138,
+      "startDate": "2026-09-08",
+      "endDate": "2026-12-06"
     },
     "365": {
-      "total": 1781,
-      "startDate": "2025-12-06",
-      "endDate": "2026-12-05"
+      "total": 1777,
+      "startDate": "2025-12-07",
+      "endDate": "2026-12-06"
     }
   },
   "assets": {
     "index.html": {
       "bytes": 42944,
-      "sha256": "44974fac3aa58903163cccfb9d19b0360f259773c7021b2c79d158de7d327215"
+      "sha256": "449622aad408817de9622c198003ddc7ad4d5b45be3a8e867c01eee637bbf6a5"
     },
     "activity-30d.svg": {
-      "bytes": 4892,
-      "sha256": "0096d50e24d8cbf610dcb33565147d17a161298dde984d75532b120e70394cbc"
+      "bytes": 4773,
+      "sha256": "07430038a885e877a80772ac307644baa202c01b081e81b7cb35feba6b57c70d"
     },
     "activity-90d.svg": {
-      "bytes": 12991,
-      "sha256": "362c19883cb785571cf479dbed973b057f5eb676cef4fcc74a164910d4ce4e7a"
+      "bytes": 12869,
+      "sha256": "651bde5782de9de1d9d2610bba3fcd51f4592be140db85427456f032ed490b52"
     },
     "activity-365d.svg": {
-      "bytes": 54035,
-      "sha256": "04e23ee0047f3adc242b5698b7a0a2f94499c51aa4f6a997577e20713ae5254f"
+      "bytes": 53915,
+      "sha256": "e353813dca23d81e683963b8191bf38c42fd4d3b52896c6e1b7bd7d2c2add29a"
     }
   }
 }
