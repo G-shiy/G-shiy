@@ -1,49 +1,49 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "86a33404563e38ac16aa2cd3d0161203c753666edaae61bb436035d2a7b0bd59",
+  "snapshotId": "5dd33dc60316b64cf884cda12359c4e9c5b4c2324232896584ff50727e7aaf9d",
   "publicDataPolicy": "daily-aggregates-only-v1",
-  "generatedAt": "2026-12-30T03:42:04.930Z",
+  "generatedAt": "2026-12-31T00:37:54.566Z",
   "source": "github",
   "username": "G-shiy",
   "sourceCommit": "f3d85bafd5487df8171000c24abfd139b1e3882e",
-  "workflowRun": "52673041919",
+  "workflowRun": "52871954535",
   "calendarDays": 365,
-  "rangeStart": "2025-12-31",
-  "rangeEnd": "2026-12-30",
+  "rangeStart": "2026-01-01",
+  "rangeEnd": "2026-12-31",
   "currentDayPartial": true,
   "ranges": {
     "30": {
       "total": 16,
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-30"
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-31"
     },
     "90": {
-      "total": 99,
-      "startDate": "2026-10-02",
-      "endDate": "2026-12-30"
+      "total": 97,
+      "startDate": "2026-10-03",
+      "endDate": "2026-12-31"
     },
     "365": {
-      "total": 1630,
-      "startDate": "2025-12-31",
-      "endDate": "2026-12-30"
+      "total": 1623,
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31"
     }
   },
   "assets": {
     "index.html": {
-      "bytes": 42909,
-      "sha256": "4151050812c434c7e1b4ff8f11aa403e8415fd72f1b7799b5011457ae4a89f07"
+      "bytes": 42914,
+      "sha256": "3f371143f7ef9722e5d2e684633edd8dac1bfca89ad6724ff63c2e9b3ffc1f14"
     },
     "activity-30d.svg": {
-      "bytes": 5011,
-      "sha256": "3e87c9fb90c1edc570325b8ae4ee9f5dd98d4f3fd13bf7db0e0cf190dabf2391"
+      "bytes": 5013,
+      "sha256": "bbbb47b328810731ab41289833e3e1204d4c6a542f31979047bc11d667277731"
     },
     "activity-90d.svg": {
-      "bytes": 11200,
-      "sha256": "2945f930fca4468e12a42daef47b16a3928e36e8e2fce8f935a020a43ec3986c"
+      "bytes": 11079,
+      "sha256": "09f4bc1220518e47f5245ccb97001263ffb69a8b82db77766712697384830efc"
     },
     "activity-365d.svg": {
-      "bytes": 51729,
-      "sha256": "7b4713c63e403bfe43bab866c742e8b0c6183fd42a3fb13d34b67d0e6f4535b4"
+      "bytes": 51605,
+      "sha256": "fc4aec16f504171b6729bc4bb40319a483ddd601e9ae405b0616409f410ed81e"
     }
   }
 }
